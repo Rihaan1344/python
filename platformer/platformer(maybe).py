@@ -13,7 +13,7 @@ WHITE = (255, 255, 255)
 BLACK = (0, 0, 0)
 
 # Load sprite sheet
-sprite_sheet = pygame.image.load("sprite_sheet.png").convert_alpha()
+sprite_sheet = pygame.image.load("platformer/sprite_sheet.png").convert_alpha()
 
 # Walking and jumping frames
 walking_frames = [(0, 110, 80, 110), (80, 110, 80, 110)]
